@@ -7,3 +7,4 @@
 + Make WLED call configureable
 + Make sound output loopable
 + Rework alarm creation (include per alarm sound)
++ Implement elevenLabs tts
