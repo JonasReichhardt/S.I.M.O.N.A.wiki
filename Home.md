@@ -1,5 +1,6 @@
 ## Feature list
 + Add instant trigger alarm from frontend
+[DONE](https://github.com/JonasReichhardt/S.I.M.O.N.A/commit/61aad8a4faf9bf9cfc1e7ab1b82c79c1f991888d)
 + Write stepper control software for Raspberry PI
 + Include new favicon
 + Styling
