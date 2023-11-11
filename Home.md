@@ -5,7 +5,7 @@
 + Create 3D printed enclosure for hardware
 + Make sound output loopable
 + Rework alarm creation (include per alarm sound)
-+ Implement elevenLabs tts
+
 + Sanitize code (variable and function names)
 
 ## Done
@@ -15,3 +15,5 @@
 [Commit](https://github.com/JonasReichhardt/S.I.M.O.N.A/commit/a65dca64b137cc924a43fe31aa51c7cc4c3cbc0a)
 + Make WLED call configureable
 [Commit](https://github.com/JonasReichhardt/S.I.M.O.N.A/commit/bd1c8975c60f3a71bf8aba5dc486dc399460f5d8)
++ Implement elevenLabs tts
+[Commit](https://github.com/JonasReichhardt/S.I.M.O.N.A/commit/9b2e58ffef28aa48c283418b69d045b4d02f62f4)
