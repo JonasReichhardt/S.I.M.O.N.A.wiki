@@ -4,6 +4,7 @@
 + Include new favicon
 + Create 3D printed enclosure for hardware
 + Make sound output loopable
++ Add volume control while creating alarm
 + Rework alarm creation (include per alarm sound)
 
 + Sanitize code (variable and function names)
