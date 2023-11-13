@@ -6,7 +6,7 @@
 + Make sound output loopable
 + Add volume control while creating alarm
 + Rework alarm creation (include per alarm sound)
-
++ Output multiple audio files
 + Sanitize code (variable and function names)
 
 ## Done
