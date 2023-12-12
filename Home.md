@@ -2,6 +2,7 @@
 ## Open
 + Write stepper control software for Raspberry PI
 + add raspbian config for gpio ports
++ make application start reliable on raspberry
 + Include new favicon
 + Create 3D printed enclosure for hardware
 + Make sound output loopable
