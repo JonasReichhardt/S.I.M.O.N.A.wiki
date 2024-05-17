@@ -9,6 +9,7 @@
 + Rework alarm creation (include per alarm sound)
 + Output multiple audio files
 + Sanitize code (variable and function names)
++ make API key input through webpage (set_api_keys function)
 
 ## Done
 + Create 3D printed enclosure for hardware
